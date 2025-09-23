@@ -1,7 +1,10 @@
 {
-  "item.tutorialmod.alexandrite": "Alexandrite Gem",
-  "item.tutorialmod.raw_alexandrite": "Raw Alexandrite",
+  "item.tutorialmod.urpl_sword": "Urpl Sword",
+  "item.tutorialmod.urpl": "Urpl",
 
-  "block.tutorialmod.alexandrite_block": "Block of Alexandrite",
-  "block.tutorialmod.raw_alexandrite_block": "Block of Raw Alexandrite"
+  "block.tutorialmod.urpl_block": "Block of Urpl",
+  "block.tutorialmod.urpl_ore": "Urpl Ore",
+
+  "creativetab.tutorialmod.urpl_blocks": "Urpl Blocks",
+  "creativetab.tutorialmod.urpl_weapons": "Urpl Weapons"
 }

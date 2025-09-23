@@ -2,6 +2,7 @@ package net.chang.tutorialmod;
 
 import com.mojang.logging.LogUtils;
 import net.chang.tutorialmod.block.ModBlocks;
+import net.chang.tutorialmod.item.ModCreativeModeTabs;
 import net.chang.tutorialmod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -44,7 +45,13 @@ public class TutorialMod
         // Register our mod's ForgeConfigSpec so that Forge can create and load the config file for us
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
 
+        // Register the mod creative tabs
+        ModCreativeModeTabs.register(modEventBus);
+
+        // Register the mod items
         ModItems.register(modEventBus);
+
+        // Register the mod blocks
         ModBlocks.register(modEventBus);
     }
 
@@ -56,15 +63,20 @@ public class TutorialMod
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
+        /*
+        if (event.getTabKey() == CreativeModeTabs.COMBAT) {
+            event.accept(ModItems.URPL_SWORD);
+        }
+
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.ALEXANDRITE);
-            event.accept(ModItems.RAW_ALEXANDRITE);
+            event.accept(ModItems.URPL);
         }
 
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(ModBlocks.ALEXANDRITE_BLOCK);
-            event.accept(ModBlocks.RAW_ALEXANDRITE_BLOCK);
+            event.accept(ModBlocks.URPL_BLOCK);
+            event.accept(ModBlocks.URPL_ORE);
         }
+         */
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
